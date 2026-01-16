@@ -1,0 +1,2 @@
+city,region,country,last_updated,temp_f,condition,wind_mph,humidity,sunrise,sunset,moon_phase,feels_like_diff,day1_date,day1_max_temp,day1_min_temp,day1_condition,day2_date,day2_max_temp,day2_min_temp,day2_condition,day3_date,day3_max_temp,day3_min_temp,day3_condition
+Louisville,Kentucky,United States of America,2026-01-16 12:45,41.5,Overcast,14.3,38,07:58 AM,05:48 PM,Waning Crescent,-7.5,2026-01-16,41.2,23.9,Cloudy ,2026-01-17,34.5,22.5,Moderate or heavy snow showers,2026-01-18,26.1,16.7,Sunny

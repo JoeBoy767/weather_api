@@ -1,0 +1,28 @@
+[
+  {
+    "city":"Louisville",
+    "region":"Kentucky",
+    "country":"United States of America",
+    "last_updated":"2026-01-16 12:45",
+    "temp_f":41.5,
+    "condition":"Overcast",
+    "wind_mph":14.3,
+    "humidity":38,
+    "sunrise":"07:58 AM",
+    "sunset":"05:48 PM",
+    "moon_phase":"Waning Crescent",
+    "feels_like_diff":-7.5,
+    "day1_date":"2026-01-16",
+    "day1_max_temp":41.2,
+    "day1_min_temp":23.9,
+    "day1_condition":"Cloudy ",
+    "day2_date":"2026-01-17",
+    "day2_max_temp":34.5,
+    "day2_min_temp":22.5,
+    "day2_condition":"Moderate or heavy snow showers",
+    "day3_date":"2026-01-18",
+    "day3_max_temp":26.1,
+    "day3_min_temp":16.7,
+    "day3_condition":"Sunny"
+  }
+]
